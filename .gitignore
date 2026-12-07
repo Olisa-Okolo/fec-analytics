@@ -1,0 +1,15 @@
+.venv/
+.idea/
+__pycache__/
+data/raw/
+data/export/
+*.duckdb
+*.duckdb.wal
+target/
+dbt_packages/
+logs/
+.user.yml
+*.p8
+*.pub
+.env
+.DS_Store
