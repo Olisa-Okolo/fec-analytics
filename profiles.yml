@@ -1,0 +1,18 @@
+fec_analytics:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: fec.duckdb
+      threads: 4
+
+    snowflake:
+      type: snowflake
+      account: "{{ env_var('SNOWFLAKE_ACCOUNT', '') }}"
+      user: "{{ env_var('SNOWFLAKE_USER', 'DBT_SVC') }}"
+      private_key_path: "{{ env_var('SNOWFLAKE_PRIVATE_KEY_PATH', '') }}"
+      role: FEC_TRANSFORMER
+      warehouse: FEC_WH
+      database: FEC_ANALYTICS
+      schema: ANALYTICS
+      threads: 4

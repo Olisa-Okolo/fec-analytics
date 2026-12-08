@@ -1,0 +1,17 @@
+version: 2
+
+sources:
+  - name: fec
+    description: "FEC 2023-2024 bulk files, loaded as text by scripts/load_raw.py"
+    schema: raw
+    loaded_at_field: loaded_at
+    freshness:
+      warn_after: {count: 7, period: day}
+      error_after: {count: 30, period: day}
+    tables:
+      - name: candidates
+        description: "Candidate master (cn.txt): one row per candidate"
+      - name: committees
+        description: "Committee master (cm.txt): one row per committee"
+      - name: contributions
+        description: "Contributions by individuals (itcont.txt), filtered to one donor state"
