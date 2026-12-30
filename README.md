@@ -1,0 +1,1 @@
+![dbt CI](https://github.com/olisa-okolo/fec-analytics/actions/workflows/dbt_ci.yml/badge.svg)
